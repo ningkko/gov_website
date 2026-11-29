@@ -385,6 +385,10 @@ button, input { font: inherit; color: inherit; }
     font-family: var(--serif); font-size: 14.5px; font-weight: 700; color: var(--blue); letter-spacing: .04em;
 }
 .g-dl a:active { background: var(--tint); }
+/* 折叠屏 / 大字号设置下，按钮文字不换行：收紧间距，文字保持一行，仍放不下时字号随宽度缩小 */
+.g-dl a { min-width: 0; gap: 6px; padding: 10px 4px; letter-spacing: .02em; }
+.g-dl-text { white-space: nowrap; min-width: 0; font-size: min(14.5px, 3.7vw); }
+.g-dl .pdf-link-tag { padding: 3px 5px; letter-spacing: 0; }
 
 /* 首页：去掉“便民服务”标签后，框顶留白收小 */
 .g-frame { padding-top: clamp(14px, 2.6vh, 24px); }

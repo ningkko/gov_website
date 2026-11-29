@@ -4002,8 +4002,8 @@ function renderHome() {
                     </nav>
                 </section>
                 <div class="g-dl">
-                    <a href="#/book/wenda"><span class="pdf-link-tag">电子书</span>问答手册全文</a>
-                    <a href="#/book/huibian"><span class="pdf-link-tag">电子书</span>政策汇编全文</a>
+                    <a href="#/book/wenda"><span class="pdf-link-tag">电子书</span><span class="g-dl-text">问答手册全文</span></a>
+                    <a href="#/book/huibian"><span class="pdf-link-tag">电子书</span><span class="g-dl-text">政策汇编全文</span></a>
                 </div>
             </main>
             <footer class="g-foot" aria-label="内江市民生工作领导小组农民工工作专项工作组 宣　内江市农民工服务中心 编"></footer>
